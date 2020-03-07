@@ -1,16 +1,16 @@
 ```js
-pawn.callNative(nativeName, paramTypes, args...)
+samp.callNative(nativeName, paramTypes, args...)
 ```
 a function to call samp natives from your JavaScript code.
 
 ## Usage
 ```js
-pawn.callNative('native name here', 'param types (specifiers)', args...);
+samp.callNative('native name here', 'param types (specifiers)', args...);
 ```
 ### Examples
 ```js
-pawn.on(EVENT_PLAYER_CONNECT, (playerid) => {
-    pawn.callNative('SendClientMessage', 'iis', playerid, 0xff00ffff, "Welcome to the server player " + playerid);
+samp.on(EVENT_PLAYER_CONNECT, (playerid) => {
+    samp.callNative('SendClientMessage', 'iis', playerid, 0xff00ffff, "Welcome to the server player " + playerid);
 });
 ```
 
