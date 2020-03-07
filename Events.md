@@ -1,20 +1,7 @@
 First of all, you can already use all samp callback names while adding an event listener; so if you don't want to use our predefined definitions, you'll be fine.
 
-```js
-on(EVENT_PLAYER_CONNECT, (playerid) => {
-   console.log('EVENT: player ' + playerid + ' has connected to the server');
-});
-```
+## Event functions: 
 
-or
-
-```js
-on('OnPlayerConnect', (playerid) => {
-   console.log('EVENT: player ' + playerid + ' has connected to the server');
-});
-```
-
-Event functions: 
 - on(eventName, function) `// adds a new listener to the given event`
 - addEventListener `// acts like *on*`
 - addListener `// acts like *on*`
@@ -25,6 +12,7 @@ Event functions:
 - registerEvent(callbackName, paramTypes) `// register a new event, e.g: from other plugins`
 
 
+## Event definitions
 
 List of pre-defined events:
 ```
