@@ -1,5 +1,5 @@
 ```
-callNative
+pawn.callNative(nativeName, paramTypes, args...)
 ```
 a function to call samp natives from your JavaScript code.
 
