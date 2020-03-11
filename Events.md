@@ -5,11 +5,12 @@ First of all, you can already use all samp callback names while adding an event 
 - on(eventName, function) `// adds a new listener to the given event`
 - addEventListener `// acts like *on*`
 - addListener `// acts like *on*`
+- fire(eventName) `// to trigger/call/fire a registered event programmatically, like CallRemoteFunction but for JS events` 
 - removeEventListener(eventName) `// removes all listeners`
 - removeEventListener(eventName, function) `// removes specific listener`
 - removeEventListener(eventName, functions[]) `// removes array of specific listeners`
 - removeListener `// acts like *removeEventListener*`
-- registerEvent(callbackName, paramTypes) `// register a new event, e.g: from other plugins`
+- registerEvent(callback/eventName, paramTypes) `// register a new event, e.g: from other plugins`
 
 
 ## Event definitions
