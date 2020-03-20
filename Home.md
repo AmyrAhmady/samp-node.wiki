@@ -2,7 +2,7 @@ Welcome to the samp-node wiki!
 
 [How to build samp-node?](https://github.com/AmyrAhmady/samp-node/wiki/Build-instruction)
 
-[But.. How to use samp-node?](https://github.com/AmyrAhmady/samp-node/wiki/Installation)
+[But... How to use samp-node?](https://github.com/AmyrAhmady/samp-node/wiki/Installation)
 
 [Add listeners for samp events/callbacks](https://github.com/AmyrAhmady/samp-node/wiki/Events)
 
