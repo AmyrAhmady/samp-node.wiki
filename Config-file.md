@@ -28,10 +28,9 @@ I'll just post examples:
 
 ## yaml config file:
 ```yml
-plugin:
-  entry_file: index.js
-  log_level: 4
-  node_flags:
-    - -r
-    - esm
+entry_file: index.js
+log_level: 4
+node_flags:
+  - -r
+  - esm
 ```
