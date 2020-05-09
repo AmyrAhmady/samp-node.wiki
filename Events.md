@@ -12,7 +12,7 @@ First of all, you can already use all samp callback names while adding an event 
 - removeListener `// acts like *removeEventListener*`
 - registerEvent(callback/eventName, paramTypes) `// register a new event, e.g: from other plugins`
 
-# SAMPNode_CallBack
+# SAMPNode_CallEvent
 This is pawn native, made to be used for calling custom registered **events** in `samp-node` environment
 Usage is pretty simple, you have the same specifiers as others
 
