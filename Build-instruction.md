@@ -8,6 +8,7 @@ You really dont need anything special
 
 ```
 git clone https://github.com/AmyrAhmady/samp-node
+git submodule update --init
 cd samp-node
 
 mkdir build
@@ -22,6 +23,7 @@ Now open build folder and open VS solution file
 
 ```
 git clone https://github.com/AmyrAhmady/samp-node
+git submodule update --init
 cd samp-node
 
 mkdir build
