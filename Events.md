@@ -13,16 +13,7 @@ First of all, you can already use all samp callback names while adding an event 
 - registerEvent(callback/eventName, paramTypes) `// register a new event, e.g: from other plugins`
 
 # SAMPNode_CallEvent
-This is pawn native, made to be used for calling custom registered **events** in `samp-node` environment
-Usage is pretty simple, you have the same specifiers as others
-
-| Specifiers   | Info                                                                         |
-|--------------|------------------------------------------------------------------------------|
-| `i, d`       | integer (both do the same thing, both can take unsigned and signed integers) |
-| `f`          | float                                                                        |
-| `s`          | string                                                                       |
-| `a`          | array of integers                                                            |
-| `v`          | array of floats                                                              |
+This is pawn native, made to be used for calling custom registered **events** in `samp-node` environment, and it calls and passes your args to your event according to specifiers you specified while registering it.
 
 ### NOTE:
 There's something you should know if you are going to use `a` or `v`, array of integers and array of floats, you **have** to specify the array size in the next parameter, don't worry it gets ignored so you don't need an `i` specifier on event registration, so without passing array size, you'll face a crash. (This doesn't happen with strings since we know the exact size, unlike arrays)
