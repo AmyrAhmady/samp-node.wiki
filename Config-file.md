@@ -1,6 +1,5 @@
 # Info
-first of all, there are two types of config files you can use, one is a json file, and the other one one is a yaml file.
-i.e: `samp-node.json` or `samp-node.yml`
+first of all, you config file should be named `samp-node.json` and placed in your server root directory
 
 ## keys and values
 
@@ -18,10 +17,8 @@ one with resources (yay!), the other without, like how it was before adding reso
 
 So by setting `enable_resources` you enable this amazing feature.
 
-NOTE: since yaml doesn't care about type of values, you clearly don't need to specify the type like in json, no need to use double quotations (" ") for strings.
-
 # Resource config file
-You need to create a file called `resource-config.json` or `resource-config.yml` (depends on what you want to use)
+You need to create a file called `resource-config.json`
 and you see the structure here:
 
 | key          |       type       | value                                                     |
@@ -31,8 +28,6 @@ and you see the structure here:
 
 # Config file structure
 I'll just post examples:
-
-## config file in JSON:
 
 ### With resources
 
@@ -65,35 +60,5 @@ resource config file (`resource-config.json`)
         "flag2"
     ]
 }
-```
-* NOTE: `entry_file` is required, otherwise your resource will fail getting loaded
-
-## config file in YAML:
-
-### With resources
-
-main config file (`samp-node.yml`):
-
-```yml
-log_level: 4
-enable_resources: true
-resources_path: samp-node
-resources:
-    - anticheat
-    - discordbot
-    - discordwebhook
-    - mongodb
-```
-* NOTE: with `enable_resources` set to `true` you need to specify `resources` unless nothing works.
-
-resource config file (`resource-config.yml`)
-
-### Without resources
-
-```yml
-entry_file: index.js
-node_flags:
-    - flag1
-    - flag2
 ```
 * NOTE: `entry_file` is required, otherwise your resource will fail getting loaded
