@@ -7,7 +7,7 @@ sampctl package install AmyrAhmady/samp-node
 
 ## non-sampctl users
 Navigate to [Release](https://github.com/AmyrAhmady/samp-node/releases) tab and download release package related to operating system of your environment, copy `samp-node.so` or `samp-node.dll` to `plugins` folder, add them to your `server.cfg`.
-now there should be a file names `node.dll` (for windows package) or `libnode.so.64` (for linux package), copy them to your server root directory, where `samp03svr` or `samp-server.exe` is.
+now there should be a file names `libnode.dll` (for windows package) or `libnode.so.93` (for linux package), copy them to your server root directory, where `samp03svr` or `samp-server.exe` is.
 
 
 # How to set it up for development
